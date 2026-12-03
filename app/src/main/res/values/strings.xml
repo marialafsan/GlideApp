@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Imágenes con Glide</string>
+    <string name="titulo">Imagen desde Glide</string>
+    <string name="txt_nombre">Nombre:</string>
+
+    <string name="btn_glide">Cargar imagen</string>
+
+    <string name="sw_circle">Modo circular</string>
+
+</resources>
